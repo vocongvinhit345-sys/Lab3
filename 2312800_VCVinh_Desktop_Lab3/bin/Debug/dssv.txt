@@ -1,0 +1,3 @@
+2312800	Vo cong	Vinh	03/04/2005	CTK47C	Nam	123456788	0905,048,128	QN	Mạng máy tính,Hệ điều hành,Lập trình CSDL
+2312774	N D	T	01/01/2002	CTK47B	Nam	987654321	0909,090,909	LD	Mạng máy tính
+2312801	Vo cong	TRIEU	03/04/2005	CTK47C	Nam	123456788	0905,048,128	QN	Mạng máy tính,Hệ điều hành,Lập trình CSDL
